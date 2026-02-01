@@ -1,0 +1,561 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+:root {
+    --color1: green;
+    --color2: black;
+    --color3: white;
+    --color4: gray;
+    --color5: rgba(0, 128, 0, 0.608);
+    --font: 'Nunito Sans', sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 7.6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color2);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color1);
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+header.arnab {
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.main-btn {
+    -webkit-transition: all 0.4s ease-out 0s;
+    transition: all 0.4s ease-out 0s;
+    -os-transition: all 0.4s ease-out 0s;
+    -moz-transition: all 0.4s ease-out 0s;
+    -o-transition: all 0.4s ease-out 0s;
+    padding: 0.4rem 0.5rem;
+    border: 2px solid var(--color1);
+    border-radius: 0.5rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--color1);
+    background-color: transparent;
+    box-shadow: 0 0.125rem 0.625rem -0.0625rem rgba(0 0 0 / 10%);
+}
+
+.main-btn:hover {
+    background-color: var(--color1);
+    color: white;
+    transition: all 0.4s ease-out 0s
+}
+
+.main-btn2 {
+    -webkit-transition: all 0.4s ease-out 0s;
+    transition: all 0.4s ease-out 0s;
+    -os-transition: all 0.4s ease-out 0s;
+    -moz-transition: all 0.4s ease-out 0s;
+    -o-transition: all 0.4s ease-out 0s;
+    padding: 0.4rem 0.5rem;
+    border: 2px solid var(--color3);
+    border-radius: 0.5rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--color3);
+    background-color: transparent;
+    box-shadow: 0 0.125rem 0.625rem -0.0625rem rgba(0 0 0 / 10%);
+}
+
+.main-btn2:hover {
+    background-color: var(--color3);
+    color: var(--color2);
+    transition: all 0.4s ease-out 0s
+}
+
+a {
+    text-decoration: none;
+    font-family: var(--font);
+}
+
+a:hover {
+    color: var(--color1) !important;
+    transition: all 0.4s ease-out 0s;
+}
+
+.nav-item {
+    margin: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    font-size: 18px;
+    position: relative;
+
+}
+
+/*link underline animation*/
+.nav-item a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background: var(--color1);
+    transform: scalex(0);
+    transform-origin: left;
+    transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.nav-item a:hover::after,
+focus::after {
+    transform: scalex(1);
+    border-bottom: 2px solid var(--color1);
+}
+
+h1 {
+    text-transform: capitalize;
+    font-weight: 500;
+    font-family: var(--font);
+}
+
+p {
+    text-transform: capitalize;
+    font-family: var(--font);
+
+}
+
+a.nav-link {
+    color: var(--color3);
+}
+
+.navbar-wrap {
+    position: fixed;
+    z-index: 1000;
+    transition: all 0.4s ease-out 0s;
+    -webkit-transition: all 0.4s ease-out 0s;
+    width: 100%;
+    left: 0;
+
+}
+
+.navbar-wrap .navbar-brand img {
+    width: 15rem;
+}
+
+.navbar-toggler:focus {
+    outline: unset;
+    border: unset;
+    box-shadow: none;
+}
+
+.navbar-wrap .main-btn {
+    margin: 10px auto;
+}
+
+.navbar-collapse li {
+    align-items: center;
+    text-align: center;
+}
+
+.navbar-collapse {
+    background-color: rgba(0 0 0 / 75%);
+    border-radius: 20px;
+}
+
+.top-banner {
+    width: 100%;
+    height: 100%;
+    background: url("../image/img1.jpg") no-repeat center;
+    background-size: cover;
+    overflow: hidden;
+    padding: 10.5rem 2.5rem;
+}
+
+.navbar-wrap.scroll-on {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.805);
+    box-shadow: 0 0.125rem 1.75rem 0 rgba(0, 0, 0, 0.09);
+    transition: all 0.15s ease-in-out 0s;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.top-banner img {
+    width: 31rem;
+    border-radius: 1rem;
+    box-sizing: border-box;
+    box-shadow: 0 0.125rem 1.75rem 0 rgba(0, 0, 0, 1.09);
+}
+
+.top-banner h1 {
+    color: var(--color3)
+}
+
+.top-banner p {
+    color: var(--color3);
+    text-align: left;
+}
+
+.brand-wrap {
+    background: url("../image/banner2.jpg") no-repeat center;
+    background-size: cover;
+    height: 10rem;
+    width: 100%;
+}
+
+.brand-wrap h1 {
+    color: var(--color3);
+    font-family: var(--font);
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 2rem;
+}
+
+.brand-wrap i {
+    color: var(--color3);
+    font-size: 50px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.brand-wrap .brand-icon {
+    margin-bottom: 10px;
+}
+
+.brand-wrap i:hover {
+    color: var(--color5);
+    transition: all 0.4s ease-out 0s;
+}
+
+.partner img {
+    width: 22rem;
+    border-radius: 1rem;
+    box-sizing: border-box;
+    box-shadow: 0 0.125rem 1.75rem 0 rgba(0, 0, 0, 1.09);
+    margin: 10px auto;
+    display: table;
+}
+
+.partner {
+    width: 100%;
+    height: 100%;
+
+
+}
+
+.card {
+    margin: 2rem auto;
+    padding: 2rem;
+    box-shadow: 0 0.125rem 1.75rem 0 rgba(0, 0, 0, 0.09);
+
+}
+
+
+
+.card p {
+    text-align: center;
+}
+
+.card h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2rem;
+    color: var(--color1);
+}
+
+.card .main-btn {
+    display: block;
+    margin: 10px auto;
+    padding: 1rem 2rem;
+    font-size: 1.3rem;
+}
+
+.card span {
+    font-weight: 600;
+    font-size: 2rem;
+    color: var(--color1);
+}
+
+.card span del {
+    font-size: 1rem;
+    color: var(--color4);
+}
+
+.testimonial-part {
+    background: url(../image/banner.jpg) no-repeat center;
+    background-size: cover;
+}
+
+.testimonial-part h1 {
+    color: var(--color3);
+    margin: 2rem;
+    font-family: var(--font);
+}
+
+.testimonial-part .carousel-item img {
+    border-radius: 1.5rem;
+    height: 18rem;
+    width: auto;
+    margin: 0.5rem auto;
+    display: table;
+    box-shadow: 0 0.125rem 1.75rem 0 rgba(0, 0, 0, 0.09);
+}
+
+.testimonial-part .carousel-indicators button {
+    background-color: var(--color1);
+    width: 0.8rem;
+    height: 0.8rem;
+    border: none;
+    border-radius: 50%;
+    margin: 0.2rem;
+}
+
+.testimonial-part .carousel-indicators button.active {
+    background-color: var(--color3);
+    border: 1px solid var(--color1);
+    
+}
+
+.testimonial-part .carousel-indicators {
+    bottom: 0rem;
+}
+
+.accordian-text h1 {
+    color: var(--color1);
+    
+}
+
+.question{
+    height: fit-content;
+}
+
+.accordion-item{
+    margin: 1rem;
+    border-radius: 1.5rem;
+    border: 1px solid var(--color1);
+}
+
+.accordion-item .accordion-button {
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: var(--font);
+    font-size: 1.15rem;
+    color: var(--color1);
+    border-radius: 1rem;
+}
+
+.accordion-body{
+    font-family: var(--font);
+    font-size: 20px;
+}
+
+h2.accordion-header{
+    color: var(--color3);
+    background-color: var(--color1);
+    border-radius: 1rem;
+}
+
+.accordion-body strong{
+    color: var(--color1);
+}
+
+.accordion-body code{
+    color: var(--color4);
+}
+
+.form{
+    width:100%;
+    height: fit-content;
+    background: url(../image/banner3.jpg) no-repeat center;
+    background-size: cover;
+     font-family: var(--font);
+}
+.form-text{
+   margin: 0 auto;
+   padding: 4.5rem;
+   
+}
+.form-text h1{
+    color: var(--color1);
+
+}
+.form-text p{
+    color: var(--color3);
+
+}
+.main-form{
+    margin: 20px auto;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.705);
+    border-radius: 1.5rem;
+   
+}
+
+.main-form .form-label{
+    color: var(--color3);
+}
+
+.main-form input::placeholder{
+    color: var(--color1);
+}
+.my-select option{
+    color: var(--color1);
+}
+
+.form-check label{
+    color: var(--color1);
+}
+
+.customer{
+    width: 100%;
+    height: fit-content;
+    background-color: var(--color2);
+    font-family: var(--font);
+}
+
+.customer h1{
+    color: var(--color3);
+    font-family: var(--font);
+    text-align: center;
+    margin: 1.5rem auto;
+}
+
+.customer span{
+    color: var(--color1);
+}
+
+.customer img{
+    width: 5.5rem;
+    padding: 7px;
+    margin: 1rem auto;
+    border-radius: 50%;
+    display: table;
+    border: 2px solid var(--color1);
+}
+
+.card-body h6{
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--color1);
+}
+
+.card-icon{
+    color: var(--color1);
+    margin: 0 auto;
+    display: table;
+    font-size: 1.2rem;
+}
+
+
+.footer{
+    background-color: var(--color2);
+    height: fit-content;
+    width: 100%;
+    font-family: var(--font);
+}
+
+.footer-content img{
+    width: 11rem;
+    margin: 1rem auto;
+    display: table;
+}
+
+.footer-content p{
+    color: var(--color3);
+    text-align: center;
+    margin: 1rem auto;
+}
+.footer-content i{
+    color: var(--color1);
+    font-size: 1.5rem;
+    margin: 0.5rem;
+    cursor: pointer;    
+}
+.footer-content h2{
+    color: var(--color3);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-content h1{
+    color: var(--color1);
+    font-family: var(--font);
+    font-size: 1.3rem;
+    margin:1rem auto;
+}
+
+.footer-content ul{
+list-style: none;
+text-align: center;
+}
+
+.footer-content ul li{
+list-style-type: none;
+text-align: center;
+}
+
+.footer-content ul li a{
+    text-align: center;
+    color: var(--color3);
+    font-size: 1rem;
+    text-decoration: none;
+    margin: 1.09rem;
+    display: table;
+}
+
+.footer-content form input{
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    border: none;
+    outline: none;
+    margin-right: 0.5rem;
+}
+.footer-content form input::placeholder{
+    color: var(--color1);
+}
+.footer-content .p1{
+    text-align:left;
+}
+
+.footer-content i:hover{
+    color: var(--color3);
+    transition: all 0.4s ease-out 0s;
+    box-shadow: 0.25rem 0.125rem 1.75rem 0 rgba(255, 255, 255, 0.09);
+    border-radius: 50%;
+}
+
+.footer .copyrite h1{
+    text-align: center;
+    color: var(--color3);
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.copyrite{
+    background-color: var(--color2);
+}
+
+.copyrite span{
+    color: var(--color1);
+    font-size: 1rem;
+}

@@ -1,0 +1,69 @@
+@media(min-width:991px) {
+    .navbar-collapse {
+        background-color: transparent;
+        text-align: center;
+        margin: 10px;
+    }
+
+    .navbar-wrap .navbar-toggler {
+        color: var(--color3);
+    }
+
+
+}
+
+@media(max-width:991px) {
+
+    .navbar-wrap .navbar-brand img {
+        width: 12rem;
+    }
+
+    a.navlink {
+        font-size: 6rem;
+    }
+
+    .navbar-wrap .navbar-toggler {
+        color: var(--color3);
+        border: unset;
+        outline: unset;
+    }
+
+    .navbar-collapse {
+        text-align: center;
+    }
+
+    .navbar-wrap .nav-link {
+        line-height: 0.2rem;
+    }
+
+.testimonial-part .carousel-item img {
+        height: 18rem;
+    width: auto;
+    }
+}
+
+@media (max-width:767px) {
+    .form-text{
+        padding: 1rem;
+    }
+
+}
+
+@media (max-width:506px) {
+    .brand-wrap i {
+        font-size: 25px;
+    }
+    .footer .copyrite h1{
+        font-size: 1rem;
+    }
+    .copyrite span {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width:1841px){
+    .testimonial-part .carousel-item img {
+        width: 80%;
+        height: auto;
+    }
+}
